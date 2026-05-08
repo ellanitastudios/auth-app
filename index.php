@@ -1,0 +1,28 @@
+<?php include('includes/header.php');?>
+<nav class="navbar navbar-expand-lg navbar-light bg-light">
+  <div class="container">
+    <a class="navbar-brand" href="index.php">Auth App | HomePage</a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navbarSupportedContent">
+      <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
+        <li class="nav-item dropdown">
+          <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+           Register/Login
+          </a>
+          <ul class="dropdown-menu">
+            <li><a class="dropdown-item" href="user/login.php">User Login</a></li>
+            <li><a class="dropdown-item" href="user/register.php">User register</a></li>
+            <li><hr class="dropdown-divider"></li>
+            <li><a class="dropdown-item" href="admin/login.php">Admin Login</a></li>
+          </ul>
+        </li>
+    </div>
+  </div>
+</nav>
+<div class ="container min-vh-100 d-flex justify-content-center align-items-center">
+    <h1>Welcome To The Authentication Manager Application</h1>
+</div>
+<?php include('includes/footer.php')?>
+
